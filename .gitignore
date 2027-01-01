@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.exe
+*.o
+*.nii
+*.nii.gz
+*.sc
+*.bin
+*.npy
+*.npz
+input
+output
+body
+body_*
